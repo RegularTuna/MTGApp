@@ -2,4 +2,5 @@
     <string name="app_name">DemoRecap</string>
     <string name="add_player_name">Add Player Name</string>
     <string name="add_player_name_hint">Your name</string>
+    <string name="your_name">Your name...</string>
 </resources>
